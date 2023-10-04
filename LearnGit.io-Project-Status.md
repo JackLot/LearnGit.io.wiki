@@ -1,4 +1,3 @@
-# LearnGit.io Project Status
 _Last updated: Oct 4, 2023_
 
 ## Weekly Updates
