@@ -1,0 +1,59 @@
+# LearnGit.io Project Status
+_Last updated: Oct 4, 2023_
+
+## Weekly Updates
+
+_Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
+
+## Course Progress
+
+LearnGit.io will have a comprehensive Git course designed to cover fundamentals through intermediate techniques. Each lesson will feature a video with coding samples, animations etc, as well as a written article. Checkmarks below indicate completion of the article and lesson video.
+
+### 1. Intro & Installation*
+
+- [ ] What is VC?
+- [ ] What is Git?
+- [ ] Install Git
+- [ ] Git Configuration
+
+### 2. Fundamental Operations*
+
+- [ ] Core terminology
+- [ ] Creating repositories
+- [ ] Tracking Files
+- [ ] Commits
+
+### 3. Backtracking Basics
+- [ ] Backtracking Basics
+- [ ] Amend
+- [ ] Revert
+
+### 4. Branching
+- [ ] Branch Basics
+- [ ] Creating and Switching Branches
+- [ ] Feature Branch Workflow
+
+### 5. Merging & Conflicts
+- [ ] Why Merge?
+- [ ] Merging Branches?
+- [ ] Merge Conflicts
+
+### 6. Collaboration
+- [ ] Teamwork Fundamentals
+- [ ] Cloning
+- [ ] Fetching & Pushing
+- [ ] The Collaborative Workflow
+
+### 7. Manipulating Commit History
+- [ ] Cherry Pick
+- [ ] Rebase
+- [ ] Interactive Rebase
+
+### 8. Helpful Techniques
+- [ ] Stash
+- [ ] Tagging
+- [ ] Reflog
+
+<sub>\* These modules will be included in the beta. Learning modules are subject to change.</sub>
+
+<br />
