@@ -5,7 +5,7 @@ _Last updated: Oct 4, 2023_
 _Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
 
 ### Oct 1 - Oct 8
-* Released [Oct newsletter]([More info](https://learngit.ck.page/posts/come-hell-or-high-water-in-this-case-water))
+* Released [Oct newsletter](https://learngit.ck.page/posts/come-hell-or-high-water-in-this-case-water)
 * Replaced damaged equipment from flood
 * Completed scripts for module 2
 * Started filming module 2 content
