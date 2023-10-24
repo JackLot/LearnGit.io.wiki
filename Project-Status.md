@@ -4,6 +4,18 @@ _Last updated: Oct 4, 2023_
 
 _Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
 
+### Oct 16 - Oct 22
+* Finished editing module 2.4
+* Fixed Outseta signup redirects
+* Locked modules 3-8 in preparation for alpha test
+* Fixed many small bugs in preparation for alpha testing
+* Released alpha test to 13 test participants
+
+### Oct 9 - Oct 15
+* Finished filming module 2 content
+* Finished editing module 2.1, 2.2 and 2.3
+* Started editing module 2.4
+
 ### Oct 1 - Oct 8
 * Released [Oct newsletter](https://learngit.ck.page/posts/come-hell-or-high-water-in-this-case-water)
 * Replaced damaged equipment from flood
@@ -19,15 +31,15 @@ LearnGit.io will have a comprehensive Git course designed to cover fundamentals 
 
 - [ ] What is VC? [Script complete]
 - [ ] What is Git? [Script complete]
-- [ ] Install Git
-- [ ] Git Configuration
+- [x] Install Git
+- [x] Git Configuration
 
 ### 2. Fundamental Operations*
 
-- [ ] Core terminology [Script complete]
-- [ ] Creating repositories [Script complete]
-- [ ] Tracking Files [Script complete]
-- [ ] Commits [Script complete]
+- [x] Core terminology [Script complete]
+- [x] Creating repositories [Script complete]
+- [x] Tracking Files [Script complete]
+- [x] Commits [Script complete]
 
 ### 3. Backtracking Basics
 - [ ] Backtracking Basics
