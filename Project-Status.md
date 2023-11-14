@@ -1,5 +1,3 @@
-_Last updated: Oct 4, 2023_
-
 ## Weekly Updates
 
 _Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
