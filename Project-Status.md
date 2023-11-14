@@ -4,6 +4,20 @@ _Last updated: Oct 4, 2023_
 
 _Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
 
+### Oct 6 - Nov 12
+* Completed the research and paperwork required to finally form my LLC!
+* Released the [November newsletter](https://newsletter.themoderncoder.com/posts/i-m-not-going-to-make-it-1)
+
+### Oct 30 - Nov 5
+* Based on alpha feedback, refactored LearnGit's giant course into 4 bite-sized learning tracks (more info below)
+* Uploaded a [new YouTube video](https://youtu.be/Sqsz1-o7nXk) on resolving merge conflicts
+* Started writing scripts for module 3
+
+### Oct 23 - Oct 29
+* Wrote scripts for lessons 2.1 and 2.2
+* Filmed 2.1 and 2.2
+* Finished editing for lessons 2.1 and 2.2
+
 ### Oct 16 - Oct 22
 * Finished editing module 2.4
 * Fixed Outseta signup redirects
@@ -23,54 +37,38 @@ _Weekly updates will start in October 2023. For progress updates prior to Octobe
 * Started filming module 2 content
 * Started scripts for module 1
 
-## Course Progress
+## Lesson Progress
 
-LearnGit.io will have a comprehensive Git course designed to cover fundamentals through intermediate techniques. Each lesson will feature a video with coding samples, animations etc, as well as a written article. Checkmarks below indicate completion of the article and lesson video.
+LearnGit will feature four bite-sized learning tracks focused around common use cases: **Fundamentals of Git, Applied Git, Git for Open Course and Advanced Git**. Each track contains approximately 10 to 15 video lessons, along with extra features such as search, interactive snippets, and visual cheatsheets.
 
-### 1. Intro & Installation*
+### Fundamentals of Git
+_The Fundamentals of Git_ learning track will be the only one released during initial launch. Early adopter feedback will be used to shape future learning tracks.
 
-- [ ] What is VC? [Script complete]
-- [ ] What is Git? [Script complete]
+#### 1. Intro & Installation*
+
+- [x] What is VC?
+- [x] What is Git?
 - [x] Install Git
 - [x] Git Configuration
 
-### 2. Fundamental Operations*
+#### 2. Fundamental Operations*
 
-- [x] Core terminology [Script complete]
-- [x] Creating repositories [Script complete]
-- [x] Tracking Files [Script complete]
-- [x] Commits [Script complete]
+- [x] Core terminology
+- [x] Creating repositories
+- [x] Tracking Files
+- [x] The Commit Workflow
 
-### 3. Backtracking Basics
-- [ ] Backtracking Basics
-- [ ] Amend
-- [ ] Revert
+#### 3. Backtracking Basics
+- [x] Examining the log
+- [ ] Undoing Changes
+- [ ] Updating Commits
 
-### 4. Branching
+#### 4. Branching & Merging
 - [ ] Branch Basics
 - [ ] Creating and Switching Branches
-- [ ] Feature Branch Workflow
+- [ ] How to Merge
+- [ ] Resolving Merge Conflicts
 
-### 5. Merging & Conflicts
-- [ ] Why Merge?
-- [ ] Merging Branches?
-- [ ] Merge Conflicts
-
-### 6. Collaboration
-- [ ] Teamwork Fundamentals
-- [ ] Cloning
-- [ ] Fetching & Pushing
-- [ ] The Collaborative Workflow
-
-### 7. Manipulating Commit History
-- [ ] Cherry Pick
-- [ ] Rebase
-- [ ] Interactive Rebase
-
-### 8. Helpful Techniques
-- [ ] Stash
-- [ ] Tagging
-- [ ] Reflog
 
 <sub>\* These modules will be included in the beta. Learning modules are subject to change.</sub>
 
