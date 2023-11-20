@@ -2,6 +2,12 @@
 
 _Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
 
+### Oct 13 - Nov 19
+* Created help/FAQ pages in preparation for early access
+* Created the early access landing page
+* Shot and edited lesson 3.2
+* Registered a LearnGit.io DBA
+
 ### Oct 6 - Nov 12
 * Completed the research and paperwork required to finally form my LLC!
 * Released the [November newsletter](https://newsletter.themoderncoder.com/posts/i-m-not-going-to-make-it-1)
