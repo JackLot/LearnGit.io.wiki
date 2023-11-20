@@ -1,7 +1,5 @@
 ## Weekly Updates
 
-_Weekly updates will start in October 2023. For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
-
 ### Oct 13 - Nov 19
 * Created help/FAQ pages in preparation for early access
 * Created the early access landing page
@@ -40,6 +38,8 @@ _Weekly updates will start in October 2023. For progress updates prior to Octobe
 * Completed scripts for module 2
 * Started filming module 2 content
 * Started scripts for module 1
+
+_For progress updates prior to October, see the [newsletter archive](https://learngit.ck.page/profile)._
 
 ## Lesson Progress
 
